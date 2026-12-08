@@ -3,6 +3,10 @@
         android:label="flutter_batch_two_assignment"
         android:name="${applicationName}"
         android:icon="@mipmap/ic_launcher">
+        <!-- Google Map API key -->
+        <meta-data
+            android:name="com.google.android.geo.API_KEY"
+            android:value="" />
         <activity
             android:name=".MainActivity"
             android:exported="true"
