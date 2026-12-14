@@ -122,7 +122,7 @@ class _QrGeneratorViewState extends State<QrGeneratorView> {
                         version: QrVersions.auto,
                         size: 200,
                         eyeStyle: QrEyeStyle(
-                          eyeShape: QrEyeShape.square,
+                          eyeShape: QrEyeShape.circle,
                           color: qrColor,
                         ),
                         dataModuleStyle: QrDataModuleStyle(
